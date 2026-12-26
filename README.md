@@ -1,6 +1,6 @@
 # Nex
 
-A media player to watch video files straight from your own servers
+A media player to watch video files straight from your own servers to your Windows PC
 
 ## Download
 
