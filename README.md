@@ -6,7 +6,7 @@ A media player to watch video files straight from your own servers to your Windo
 
 ## Download
 
-- **Windows:** [Nex-setup.exe](https://github.com/Elemental21-pixel-beep/nex/releases/latest/download/Nex-setup.exe)
+- **Windows:** [Nex-setup.exe](https://github.com/Elemental21-pixel-beep/nex/releases/download/v0.1.0/Nex-setup.exe)
 
 **STILL IN DEVELOPMENT, EXPECT BUGS!**
 
